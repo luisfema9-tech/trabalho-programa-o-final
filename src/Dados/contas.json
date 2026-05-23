@@ -1,0 +1,169 @@
+{
+  "usuarios": [
+    {
+      "codigo": "1234",
+      "nome": "Jandrei",
+      "senha": "123",
+      "tipo": "normal",
+      "saldo": 1107,
+      "chavePix": "jandrei123",
+      "pixCodigo": "5226"
+    },
+    {
+      "codigo": "5678",
+      "nome": "Luis",
+      "senha": "1234",
+      "tipo": "admin",
+      "saldo": 5840,
+      "chavePix": "luisadmin",
+      "pixCodigo": "2719"
+    },
+    {
+      "codigo": "9012",
+      "nome": "Paulo",
+      "senha": "111",
+      "tipo": "normal",
+      "saldo": 800,
+      "chavePix": "paulo123",
+      "pixCodigo": "1464"
+    },
+    {
+      "codigo": "3456",
+      "nome": "João",
+      "senha": "12345",
+      "tipo": "normal",
+      "saldo": 400,
+      "chavePix": "12345"
+    },
+    {
+      "codigo": "7890",
+      "nome": "Pablo",
+      "senha": "1234",
+      "tipo": "normal",
+      "saldo": 400,
+      "chavePix": "1234"
+    },
+    {
+      "codigo": "2345",
+      "nome": "Carlei",
+      "senha": "1234",
+      "tipo": "normal",
+      "saldo": 700,
+      "chavePix": "1234"
+    },
+    {
+      "codigo": "6789",
+      "nome": "Daniel",
+      "senha": "123",
+      "tipo": "normal",
+      "saldo": 200,
+      "chavePix": ""
+    },
+    {
+      "codigo": "1671",
+      "nome": "jf",
+      "senha": "222",
+      "tipo": "normal",
+      "saldo": 11,
+      "chavePix": "jf44",
+      "pixCodigo": "9423"
+    },
+    {
+      "codigo": "1234",
+      "nome": "Jandrei",
+      "senha": "123",
+      "tipo": "normal",
+      "saldo": 1097,
+      "chavePix": "jandrei123",
+      "pixCodigo": "5226"
+    },
+    {
+      "codigo": "1234",
+      "nome": "Jandrei",
+      "senha": "123",
+      "tipo": "normal",
+      "saldo": 1010,
+      "chavePix": "jandrei123",
+      "pixCodigo": "5226"
+    }
+  ],
+  "transacoes": [
+    {
+      "tipo": "Transferência",
+      "origem": "Jandrei",
+      "destino": "Luis",
+      "valor": 200,
+      "data": "15/05/2026, 21:09:01"
+    },
+    {
+      "tipo": "Depósito ADM",
+      "origem": "Luis",
+      "destino": "Jandrei",
+      "valor": 300,
+      "data": "15/05/2026, 21:11:58"
+    },
+    {
+      "tipo": "Transferência",
+      "origem": "João",
+      "destino": "Jandrei",
+      "valor": 100,
+      "data": "15/05/2026, 21:29:44"
+    },
+    {
+      "tipo": "Transferência",
+      "origem": "Jandrei",
+      "destino": "Luis",
+      "valor": 200,
+      "data": "16/05/2026, 20:11:17"
+    },
+    {
+      "tipo": "Transferência",
+      "origem": "Jandrei",
+      "destino": "Pablo",
+      "valor": 200,
+      "data": "18/05/2026, 19:55:34"
+    },
+    {
+      "tipo": "Transferência",
+      "origem": "Jandrei",
+      "destino": "Luis",
+      "valor": 200,
+      "data": "21/05/2026, 12:43:14"
+    },
+    {
+      "tipo": "Depósito",
+      "origem": "Banco",
+      "destino": "Jandrei",
+      "valor": 1,
+      "data": "21/05/2026, 12:43:40"
+    },
+    {
+      "tipo": "Depósito",
+      "origem": "Banco",
+      "destino": "Jandrei",
+      "valor": 11,
+      "data": "21/05/2026, 13:30:06"
+    },
+    {
+      "tipo": "Depósito",
+      "origem": "Banco",
+      "destino": "Jandrei",
+      "valor": 35,
+      "data": "21/05/2026, 15:09:56"
+    },
+    {
+      "tipo": "Transferência",
+      "origem": "Jandrei",
+      "destino": "Luis",
+      "valor": 240,
+      "data": "21/05/2026, 19:56:04"
+    },
+    {
+      "tipo": "Depósito",
+      "origem": "Banco",
+      "destino": "Jandrei",
+      "valor": 200,
+      "data": "21/05/2026, 19:57:49"
+    }
+  ]
+}
